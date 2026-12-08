@@ -193,10 +193,10 @@ em { font-style: italic; color: var(--rose-vif); }
 
 .float { position: absolute; will-change: transform; }
 .js .float { opacity: 0; animation: popIn .9s var(--ease) forwards; }
-.float--laptop  { left: 4%; top: 0; width: 34%; animation-delay: .6s !important; }
+.float--laptop  { left: 4%; top: 8%; width: 32%; animation-delay: .6s !important; }
 .float--phone   { right: 0; top: 30%; width: 14%; animation-delay: .75s !important; }
 .float--stat    { right: 0; bottom: 3%; animation-delay: .9s !important; }
-.float--sticker { left: -6%; bottom: 14%; animation-delay: 1.05s !important; }
+.float--sticker { left: 14%; top: -2%; animation-delay: 1.05s !important; }
 @keyframes popIn { from { opacity: 0; scale: .8; } to { opacity: 1; scale: 1; } }
 
 .float > * { animation: bob 6s ease-in-out infinite; }
