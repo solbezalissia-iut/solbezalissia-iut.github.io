@@ -183,7 +183,7 @@ em { font-style: italic; color: var(--rose-vif); }
 }
 .hero__me {
   position: absolute; left: 50%; bottom: 0; width: min(84%, 560px); max-width: none;
-  -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent);
+  -webkit-mask-image: linear-gradient(#000 80%, transparent), linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(#000 80%, transparent), linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-composite: intersect;
   translate: -50% 0;
   filter: drop-shadow(0 30px 40px rgba(92,61,61,.25));
   will-change: transform;
@@ -193,10 +193,10 @@ em { font-style: italic; color: var(--rose-vif); }
 
 .float { position: absolute; will-change: transform; }
 .js .float { opacity: 0; animation: popIn .9s var(--ease) forwards; }
-.float--laptop  { left: -8%; bottom: 5%; width: 36%; animation-delay: .6s !important; }
+.float--laptop  { left: 4%; top: 0; width: 34%; animation-delay: .6s !important; }
 .float--phone   { right: 0; top: 30%; width: 14%; animation-delay: .75s !important; }
 .float--stat    { right: 0; bottom: 3%; animation-delay: .9s !important; }
-.float--sticker { left: -4%; top: 12%; animation-delay: 1.05s !important; }
+.float--sticker { left: -6%; bottom: 14%; animation-delay: 1.05s !important; }
 @keyframes popIn { from { opacity: 0; scale: .8; } to { opacity: 1; scale: 1; } }
 
 .float > * { animation: bob 6s ease-in-out infinite; }
@@ -205,7 +205,7 @@ em { font-style: italic; color: var(--rose-vif); }
 .float--sticker > * { animation-duration: 6.5s; animation-delay: -3s; }
 @keyframes bob { 50% { translate: 0 -10px; } }
 
-.float--laptop .laptop { transform: rotate(-8deg) rotateY(14deg); }
+.float--laptop .laptop { transform: rotate(-6deg); }
 .float--phone .phone   { transform: rotate(9deg); }
 .tag {
   position: absolute; left: 50%; bottom: -1.6rem; translate: -50% 0; white-space: nowrap;
@@ -529,9 +529,9 @@ em { font-style: italic; color: var(--rose-vif); }
   .hero__title { font-size: clamp(2.1rem, 9.6vw, 3rem); white-space: normal; }
   .hero__sub { font-size: 1rem; }
   .hero__stage { height: 420px; }
-  .float--laptop { width: 52%; left: -4%; top: 10%; }
-  .float--phone { width: 26%; }
-  .float--stat { right: 0; bottom: 3%; }
+  .float--laptop { width: 44%; left: 0; top: 0; }
+  .float--phone { width: 20%; right: 0; top: 4%; }
+  .float--stat { display: none; }
   .float--phone .tag { display: none; }
   .statcard { max-width: 170px; padding: .6rem .8rem .6rem .6rem; }
   .statcard__ico { width: 34px; height: 34px; }
