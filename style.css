@@ -283,6 +283,17 @@ em { font-style: italic; color: var(--rose-vif); }
 .fiche__item span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--rose-sombre); margin-bottom: .3rem; }
 .fiche__item b { font-weight: 600; color: var(--brun-fonce); line-height: 1.35; display: block; }
 
+/* ── Parcours ── */
+.parcours { width: var(--wrap); margin: 1rem auto 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; position: relative; }
+.parcours::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 1.85rem; border-top: 2px dashed var(--rose-poudre); }
+.parcours li { position: relative; padding: 3rem 1.3rem 1.2rem; background: var(--beige); border-radius: 20px; }
+.parcours li::before { content: ""; position: absolute; left: 1.3rem; top: 1.45rem; width: 14px; height: 14px; border-radius: 50%; background: var(--brun-fonce); box-shadow: 0 0 0 4px var(--beige); }
+.parcours li.is-next::before { background: var(--blanc); border: 2px solid var(--rose-vif); }
+.parcours span { position: absolute; top: 1.2rem; left: 2.8rem; font-size: .78rem; font-weight: 700; letter-spacing: .06em; color: var(--rose-sombre); }
+.parcours b { display: block; font-family: var(--font-titre); font-size: 1.15rem; color: var(--brun-fonce); }
+.parcours small { display: block; margin-top: .3rem; font-size: .86rem; color: var(--brun); line-height: 1.4; }
+.acc__ctx { margin: 0 0 .9rem; font-size: .92rem; color: var(--brun); }
+
 /* ── Sections ──────────────────────────── */
 .section { width: var(--wrap); margin: 0 auto; padding: 6.5rem 0 2rem; }
 .section__head { max-width: 760px; margin-bottom: 3rem; }
@@ -328,7 +339,7 @@ em { font-style: italic; color: var(--rose-vif); }
 .kpi span { display: block; margin-top: .35rem; font-size: .8rem; line-height: 1.3; color: var(--brun); }
 .case__links { display: flex; flex-wrap: wrap; gap: .7rem; }
 
-.minis { display: grid; grid-template-columns: auto 1fr 1fr; gap: 1rem; align-items: stretch; }
+.minis { display: grid; grid-template-columns: auto 1fr 1fr 1fr; gap: 1rem; align-items: stretch; }
 .minis__title { margin: 0; align-self: center; font-family: var(--font-script); font-size: 2.6rem; color: var(--rose-vif); padding-right: 1rem; }
 .mini { border: 1.5px dashed var(--rose-poudre); border-radius: var(--radius); padding: 1.1rem 1.3rem; }
 .mini b { display: block; font-family: var(--font-titre); color: var(--brun-fonce); font-size: 1.1rem; margin-bottom: .25rem; }
@@ -375,7 +386,7 @@ em { font-style: italic; color: var(--rose-vif); }
 .skill p { margin: 0; font-size: .94rem; color: #574040; }
 .skill__proof { margin-top: auto !important; padding-top: .9rem; border-top: 1px dashed var(--beige-sombre); }
 .skill__proof b { display: inline-block; margin-right: .4rem; font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; background: var(--rose-pale); color: var(--rose-sombre); padding: .15rem .5rem; border-radius: 6px; }
-.tools-row { margin-top: 1.4rem; display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--beige-sombre); border-radius: 20px; overflow: hidden; border: 1px solid var(--beige-sombre); }
+.tools-row { margin-top: 1.4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--beige-sombre); border-radius: 20px; overflow: hidden; border: 1px solid var(--beige-sombre); }
 .tools-row div { background: var(--beige); padding: 1rem 1.1rem; font-size: .86rem; color: var(--brun-fonce); }
 .tools-row span { display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--rose-sombre); margin-bottom: .2rem; }
 
@@ -496,6 +507,8 @@ em { font-style: italic; color: var(--rose-vif); }
   .contact__grid { grid-template-columns: 1fr 1fr; }
   .contact__docs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; }
   .minis { grid-template-columns: 1fr 1fr; }
+  .parcours { grid-template-columns: 1fr; }
+  .parcours::before { display: none; }
   .minis__title { grid-column: 1 / -1; }
 }
 
