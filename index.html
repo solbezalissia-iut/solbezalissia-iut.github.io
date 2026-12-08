@@ -451,13 +451,14 @@
     <div>
       <p class="eyebrow">05 · Derrière l'objectif</p>
       <h2>Ma photographie <em>a.s_shoots_</em></h2>
-      <p class="section__lead">Autodidacte, je photographie pour le plaisir : concerts de <b>GIMS</b> (Arena de Montpellier, 9 décembre 2025) et de <b>Damso</b> (Montpellier, 24 avril), sport, portraits. Ça me sert aussi au travail : c'est moi qui couvre en photo et en vidéo les événements du CFA.</p>
+      <p class="section__lead">Autodidacte, je photographie le sport (sélectif national de kayak et eFoil à Marseille), les portraits en studio, la danse, les familles et les animaux. J'ai aussi photographié les concerts de <b>GIMS</b> (Arena de Montpellier, 9 décembre 2025) et de <b>Damso</b> (Montpellier, 24 avril 2026). Ça me sert au travail : c'est moi qui couvre en photo et en vidéo les événements du CFA.</p>
     </div>
     <div class="filters" role="group" aria-label="Filtrer les photos">
       <button class="chip is-on" data-gfilter="all">Tout</button>
-      <button class="chip" data-gfilter="concert">Concert</button>
       <button class="chip" data-gfilter="sport">Sport</button>
       <button class="chip" data-gfilter="portrait">Portrait</button>
+      <button class="chip" data-gfilter="danse">Danse</button>
+      <button class="chip" data-gfilter="famille">Famille &amp; couple</button>
       <button class="chip" data-gfilter="animaux">Animaux</button>
     </div>
   </header>
@@ -465,13 +466,29 @@
   <!--
     POUR AJOUTER UNE PHOTO : copier une ligne <figure> ci-dessous,
     mettre l'image dans img/galerie/ (format .webp ou .jpg, 1400 px de large maximum),
-    changer src, alt et data-cat (concert, sport, portrait ou animaux).
+    changer src, alt et data-cat (sport, portrait, danse, famille ou animaux).
   -->
   <div class="gallery">
-    <figure class="gitem" data-cat="concert"><img src="img/galerie/concert-gims.webp" alt="GIMS sur scène à l'Arena de Montpellier" loading="lazy" width="1400" height="2489"><figcaption>GIMS · Arena Montpellier</figcaption></figure>
-    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-kayak.webp" alt="Kayakiste en pleine course" loading="lazy" width="1080" height="1620"><figcaption>Kayak</figcaption></figure>
-    <figure class="gitem" data-cat="portrait"><img src="img/galerie/portrait-marjulia.webp" alt="Portrait en lumière violette" loading="lazy" width="1080" height="1620"><figcaption>Portrait · lumière UV</figcaption></figure>
-    <figure class="gitem" data-cat="animaux"><img src="img/galerie/animaux-jordi.webp" alt="Chow-chow sous la neige" loading="lazy" width="1400" height="1867"><figcaption>Chow-chow</figcaption></figure>
+    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-kayak2.webp" alt="Kayakiste qui sort de l'eau, course de kayak de mer à Marseille" loading="lazy" width="1152" height="1536"><figcaption>Sélectif national, Marseille</figcaption></figure>
+    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-efoil1.webp" alt="eFoil sur la Méditerranée à Marseille" loading="lazy" width="1200" height="1600"><figcaption>eFoil, Marseille</figcaption></figure>
+    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-kayak4.webp" alt="Kayakiste portant son bateau sur la plage" loading="lazy" width="1152" height="1536"><figcaption>Sélectif national, Marseille</figcaption></figure>
+    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-kayak6.webp" alt="Kayakiste qui court sur la plage avec son kayak" loading="lazy" width="1152" height="1536"><figcaption>Sélectif national, Marseille</figcaption></figure>
+    <figure class="gitem" data-cat="sport"><img src="img/galerie/sport-kayak1.webp" alt="Kayakiste dans les vagues" loading="lazy" width="1152" height="1536"><figcaption>Sélectif national, Marseille</figcaption></figure>
+    <figure class="gitem" data-cat="portrait"><img src="img/galerie/portrait-portrait1.webp" alt="Portrait en lumière violette" loading="lazy" width="1080" height="1350"><figcaption>Portrait, lumière UV</figcaption></figure>
+    <figure class="gitem" data-cat="portrait"><img src="img/galerie/portrait-portrait3.webp" alt="Portrait en lumière verte et rouge" loading="lazy" width="1080" height="1350"><figcaption>Portrait, gélatines de couleur</figcaption></figure>
+    <figure class="gitem" data-cat="danse"><img src="img/galerie/danse-danse7.webp" alt="Danseuse en plein saut sur fond noir" loading="lazy" width="1080" height="1439"><figcaption>Danse</figcaption></figure>
+    <figure class="gitem" data-cat="danse"><img src="img/galerie/danse-danse2.webp" alt="Portrait d'une danseuse en lumière rouge" loading="lazy" width="1080" height="1440"><figcaption>Danse</figcaption></figure>
+    <figure class="gitem" data-cat="danse"><img src="img/galerie/danse-danse6.webp" alt="Danseuse assise sur une chaise" loading="lazy" width="1080" height="1439"><figcaption>Danse</figcaption></figure>
+    <figure class="gitem" data-cat="danse"><img src="img/galerie/danse-danse4.webp" alt="Danseuse en lumière bleue" loading="lazy" width="1080" height="1440"><figcaption>Danse</figcaption></figure>
+    <figure class="gitem" data-cat="danse"><img src="img/galerie/danse-danse5.webp" alt="Danseuse de dos, robe en dentelle" loading="lazy" width="1080" height="1439"><figcaption>Danse</figcaption></figure>
+    <figure class="gitem" data-cat="famille"><img src="img/galerie/famille-couple3.webp" alt="Couple en studio" loading="lazy" width="1200" height="1600"><figcaption>Séance couple</figcaption></figure>
+    <figure class="gitem" data-cat="famille"><img src="img/galerie/famille-couple5.webp" alt="Couple souriant en studio" loading="lazy" width="1200" height="1600"><figcaption>Séance couple</figcaption></figure>
+    <figure class="gitem" data-cat="famille"><img src="img/galerie/famille-famille3.webp" alt="Famille en studio" loading="lazy" width="1200" height="1600"><figcaption>Séance famille</figcaption></figure>
+    <figure class="gitem" data-cat="famille"><img src="img/galerie/famille-famille5.webp" alt="Famille de cinq personnes en studio" loading="lazy" width="1200" height="799"><figcaption>Séance famille</figcaption></figure>
+    <figure class="gitem" data-cat="animaux"><img src="img/galerie/animaux-chien1.webp" alt="Chien noir, portrait serré" loading="lazy" width="1200" height="1600"><figcaption>Portrait animalier</figcaption></figure>
+    <figure class="gitem" data-cat="animaux"><img src="img/galerie/animaux-chien4.webp" alt="Chien noir assis dans un kayak" loading="lazy" width="959" height="1279"><figcaption>Portrait animalier</figcaption></figure>
+    <figure class="gitem" data-cat="animaux"><img src="img/galerie/animaux-chien3.webp" alt="Chien noir allongé sur le sable" loading="lazy" width="1152" height="1536"><figcaption>Portrait animalier</figcaption></figure>
+    <figure class="gitem" data-cat="animaux"><img src="img/galerie/animaux-chat2.webp" alt="Chat tigré sur fond noir" loading="lazy" width="1080" height="1440"><figcaption>Portrait animalier</figcaption></figure>
   </div>
   <div class="photo__cta reveal">
     <a href="https://www.instagram.com/a.s_shoots_/" class="btn btn--dark" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg> Voir plus sur Instagram</a>
