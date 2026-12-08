@@ -47,7 +47,24 @@
     $$('[data-count]', e.target).forEach(compter);
     io.unobserve(e.target);
   }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
-  $$('.reveal, .gitem').forEach(el => io.observe(el));
+  const enAttente = new Set($$('.reveal, .gitem'));
+  enAttente.forEach(el => io.observe(el));
+  io.unobserve = (orig => el => { enAttente.delete(el); orig.call(io, el); })(io.unobserve);
+  /* Filet de sécurité : tout bloc déjà passé à l'écran s'affiche, même si l'observateur l'a manqué */
+  let rafRev = 0;
+  const verifier = () => {
+    rafRev = 0;
+    enAttente.forEach(el => {
+      if (el.getBoundingClientRect().top < innerHeight) {
+        el.classList.add('is-in');
+        $$('[data-count]', el).forEach(compter);
+        enAttente.delete(el);
+      }
+    });
+  };
+  addEventListener('scroll', () => { if (!rafRev) rafRev = requestAnimationFrame(verifier); }, { passive: true });
+  addEventListener('load', verifier);
+  setTimeout(verifier, 800);
 
   /* Délai en cascade pour les grilles */
   $$('.skills__grid, .fiche__grid, .life__grid, .acc').forEach(g =>
